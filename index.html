@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#123D35">
+  <title>PRANI-100 | Every Drop Creates Magic</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="mobile-page">
+  <main id="welcome" class="welcome-screen m01-screen">
+    <div class="m01-card">
+      <div class="m01-art landing-art"><p class="m01-kicker">A SPECIAL INVITATION TO CELEBRATE</p><img class="portrait" src="assets/100th Resin Workshop Portrait.png" alt="Pranitha at her 100th resin workshop"><p class="art-caption">A Journey Worth Celebrating</p></div>
+      <div class="m01-copy">
+        <img class="brand-logo" src="assets/prani-logo-fitted.png" alt="PRANI ART WORKS lotus logo">
+        <p class="eyebrow">28–29 NOVEMBER 2026 · HYDERABAD</p>
+        <h1>The Masterpiece <em>of Memories</em></h1>
+        <p class="drop-script">Every Drop Creates Magic.</p>
+        <div class="milestone-intro"><h2>A Beautiful Journey.<br>A Remarkable Milestone.</h2><p>Join us in celebrating Pranitha’s 100th Resin Art Workshop.</p></div>
+        <form id="nameForm" class="name-form">
+          <label for="guestName">Your name</label>
+          <input id="guestName" maxlength="32" autocomplete="name" placeholder="Enter your name">
+          <button type="submit">Enter the Celebration <b>→</b></button>
+        </form><p class="invitation-footer">Your Drop. Our Masterpiece.</p>
+      </div>
+    </div>
+  </main>
+  <section id="acknowledgement" class="m01-screen ack-screen" hidden>
+    <div class="m01-card">
+      <div class="m01-art ack-art"><p class="m01-kicker">A HUNDRED WORKSHOPS · COUNTLESS MEMORIES</p><img class="portrait" src="assets/welcome-portrait.jpg" alt="Pranitha in festive lime-green attire"><p class="art-caption">You’re part of something special.</p></div>
+      <div class="m01-copy">
+        <img class="brand-logo" src="assets/prani-logo-fitted.png" alt="PRANI ART WORKS lotus logo">
+        <p class="eyebrow">THE CENTURY CELEBRATION</p>
+        <h1 id="ackName" tabindex="-1">Welcome!</h1>
+        <h2>Welcome to the 100th Resin Art Workshop</h2>
+        <p>Thank you for being here. We are so happy to have you with us as we celebrate Pranitha’s 100th Resin Art Workshop. Let’s create and make unforgettable memories together!</p>
+        <p class="drop-script">Your Drop. Our Masterpiece.</p>
+                <button id="continueGuest" class="m01-gold">Continue to my celebration →</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="app" class="app-shell" hidden>
+    <header class="topbar">
+      <img src="assets/prani-logo-fitted.png" alt="PRANI ART WORKS">
+      <div><small>100TH RESIN ART WORKSHOP</small><strong id="topName">Welcome</strong></div>
+      
+    </header>
+    <section id="journey" class="view active">
+      <div class="hero-card">
+        <div class="hero-copy">
+          <p class="eyebrow">A JOURNEY WORTH CELEBRATING</p>
+          <h2 id="personalHello">Welcome!</h2>
+          <p class="welcome-message">Today is more than a workshop. You are part of a beautiful milestone in Pranitha's artistic journey. Let's celebrate, create and make unforgettable memories together!</p>
+        </div>
+        <img src="assets/100th Resin Workshop Celebration.png" alt="Pranitha celebrating her 100th Resin Art Workshop">
+      </div>
+      <article class="quote-card">
+        <p>From a Small Beginning</p><span>to a Remarkable Milestone</span>
+        <div class="timeline"><i></i><b>Starting with passion</b><i></i><b>A hundred beautiful creations</b><i></i></div>
+      </article>
+      <div class="guest-pass"><img src="assets/prani-logo-fitted.png" alt=""><div><small>CENTURY GUEST PASS</small><strong id="passName">Guest</strong><span>100th Resin Art Workshop · 28–29 Nov 2026 · Hyderabad</span></div></div>
+      <div class="pour-card"><p class="eyebrow">A SECRET IS HIDDEN HERE</p><h3>Pour your colours to reveal it ✦</h3>
+        <div class="pour-stage"><canvas id="colorCanvas"></canvas><div class="secret"><small id="secCong">CONGRATULATIONS</small><b id="secHello">Hello!</b><em id="secJourney">Your artistic journey begins now 😊</em><span id="secSoul"></span></div><canvas id="pourCanvas" aria-label="Drag over the gold dust to pour colours"></canvas></div>
+        <p id="pourHint" class="pour-hint">Drag your finger over the gold dust ✦</p>
+        <div id="pourActions" hidden><button id="savePour" class="primary-button">Save my resin art</button><a class="secondary-button follow" href="https://www.instagram.com/praniartworks/" target="_blank" rel="noopener">Follow @praniartworks on Instagram</a></div>
+        <button id="pourClear" class="secondary-button">Pour again</button></div>
+      <figure class="family-card"><img src="assets/prani-original-artworks.jpg" alt="Pranitha's resin art creations"><figcaption>Created by Pranitha ✦ every piece tells a story</figcaption></figure>
+      <figure class="family-card"><img src="assets/prani-family.jpg" alt="The PRANI ART WORKS family"><figcaption>Our beautiful PRANI family</figcaption></figure>
+      <h3>Take a keepsake home</h3>
+      <div class="action-grid three"><button data-action="certificate">✦<span>Century Artist<br><small>Certificate</small></span></button><button data-action="photo">◎<span>Photo Studio<br><small>Branded frame</small></span></button><button data-action="signature">❖<span>Resin Signature<br><small>Your name in art</small></span></button></div>
+      <a class="secondary-button follow" href="https://www.instagram.com/praniartworks/" target="_blank" rel="noopener">Follow @praniartworks</a>
+    </section>
+
+  </div>
+
+  <dialog id="modal" class="modal"><button id="modalClose" class="modal-close" aria-label="Close">×</button><div id="modalContent"></div></dialog>
+  <script src="script.js"></script>
+</body>
+</html>
