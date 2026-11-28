@@ -13,5 +13,7 @@ Space = add drop | Shift+Enter = reveal early (backup) | R = reset | F = full sc
 ## Things you can edit
 - celebration.js: CONFIG.TOTAL = number of guests; NOTES = the 18 tribute notes
 
-## Upload to GitHub Pages (QR link stays the same)
-index.html, script.js, style.css, assets/ folder. Keep celebration.html / celebration.js / celebration.css on the laptop.
+## Guest site
+Published at: https://veeram18.github.io/praniarts-100/
+
+The QR code for guest phones should point to this URL. GitHub Pages serves `index.html`, `script.js`, `style.css`, and the `assets/` folder from the repository root. Keep `celebration.html`, `celebration.js`, and `celebration.css` on the laptop; they are for the offline event presentation.
